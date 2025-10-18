@@ -1,0 +1,44 @@
+:root{
+  --bg:#f6f8fb;
+  --card:#fff;
+  --muted:#666;
+  --accent:#2563eb;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI, system-ui, Arial; background:var(--bg); margin:0; color:#111}
+.container{max-width:900px;margin:24px auto;padding:16px}
+header h1{margin:0;font-size:2rem;font-weight:600;text-align: center}
+.muted{color:var(--muted)}
+main{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+.card{background:var(--card);padding:12px;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,0.05)}
+.card1{background:var(--card);padding:12px;width: 100%;border-radius:4px;box-shadow:0 1px 2px rgba(0,0,0,0.05)}
+.row{display:flex;gap:8px;align-items:center}
+/* allow flex children to shrink properly and avoid overflow */
+.row > *{min-width:0}
+input[type=file]{flex:1}
+input[type=text], input[type=file], input[id=searchQ]{padding:8px;border:1px solid #ddd;border-radius:6px;flex:1;min-width:0}
+button{padding:8px 12px;border-radius:6px;border:none;background:#eee;cursor:pointer}
+/* search card style */
+.search-card{background:#fff}
+.search-card .row input{flex:1}
+.search-card .row button{flex:0 0 110px}
+button.primary{background:var(--accent);color:white}
+.status{margin-top:8px}
+.file-list{list-style:none;padding:0;margin:0}
+.file-list li{padding:6px 8px;border-bottom:1px solid #f0f0f0;display:flex;justify-content:space-between;align-items:center}
+.file-list li a{color:var(--accent);text-decoration:none}
+footer{margin-top:14px;text-align:center}
+
+@media(min-width:700px){
+  /* make left column significantly wider so Upload and Search have more room */
+  main{grid-template-columns:4fr 1fr}
+  .search-card .row input{font-size:1.05rem;padding:12px}
+  .search-card .row button{flex:0 0 130px}
+}
+
+@media(min-width:1200px){
+  /* very wide screens: give search even more space */
+  main{grid-template-columns:5fr 1fr}
+  .search-card .row input{font-size:1.1rem;padding:14px}
+  .search-card .row button{flex:0 0 140px}
+}

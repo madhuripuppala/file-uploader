@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BST File Uploader</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1 >BST File Uploader</h1>
+        <p class="muted"></p>
+      </header>
+
+      <main>
+        <div class="card">
+          <h2>Upload</h2>
+          <div class="row">
+            <input id="fileInput" type="file" />
+            <button id="uploadBtn" class="primary">Upload</button>
+          </div>
+          <div id="uploadResult" class="status"></div>
+        </div>
+
+        <div class="card search-card">
+          <h2>Search</h2>
+          <div class="row">
+            <input id="searchQ" placeholder="filename" />
+            <button id="searchBtn" class="primary">Search</button>
+          </div>
+          <pre id="searchResult" class="status"></pre>
+        </div>
+
+        <div class="card">
+          <h2>Uploaded files</h2>
+          <ul id="fileList" class="file-list">Loading</ul>
+        </div>
+      </main>
+
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
